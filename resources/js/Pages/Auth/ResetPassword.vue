@@ -247,7 +247,15 @@ const submit = () => {
 .reset-wrapper {
     min-height: 100vh;
     position: relative;
-    background: linear-gradient(135deg, #0f172a 0%, #1e293b 50%, #0f172a 100%);
+        background: linear-gradient(
+    135deg,
+    #0a1a2f 0%,
+    #0f2e4f 35%,
+    #123a5f 50%,
+    #1a2b4a 65%,
+    #3b1b3f 85%,
+    #4a1f3d 100%
+    );
     overflow: hidden;
 }
 

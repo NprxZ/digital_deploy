@@ -166,7 +166,16 @@ const submit = () => {
 .login-wrapper {
     min-height: 100vh;
     position: relative;
-    background: linear-gradient(135deg, #0f172a 0%, #1e293b 50%, #0f172a 100%);
+    background: linear-gradient(
+    135deg,
+    #0a1a2f 0%,
+    #0f2e4f 35%,
+    #123a5f 50%,
+    #1a2b4a 65%,
+    #3b1b3f 85%,
+    #4a1f3d 100%
+    );
+
     overflow: hidden;
 }
 
@@ -179,7 +188,7 @@ const submit = () => {
     height: 100%;
     opacity: 0.03;
     background-image: 
-        radial-gradient(circle at 25% 25%, rgba(59, 130, 246, 0.2) 0%, transparent 50%),
+        radial-gradient(circle at 25% 25%, rgba(235, 13, 255, 0.2) 0%, transparent 50%),
         radial-gradient(circle at 75% 75%, rgba(59, 130, 246, 0.2) 0%, transparent 50%);
     pointer-events: none;
 }
